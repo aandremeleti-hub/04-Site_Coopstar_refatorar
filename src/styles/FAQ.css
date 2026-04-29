@@ -1,0 +1,54 @@
+/* FAQ.css */
+.faq {
+  position: relative;
+}
+
+.faq-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--color-gray-200);
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: none;
+  border: none;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-gray-900);
+  cursor: pointer;
+  padding: 1rem 0;
+  text-align: left;
+  transition: var(--transition);
+}
+
+.faq-question:hover {
+  color: var(--color-red-primary);
+}
+
+.faq-icon {
+  color: var(--color-red-primary);
+  transition: transform 0.3s ease;
+}
+
+.faq-question[aria-expanded="true"] .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  overflow: hidden;
+}
+
+.faq-answer-inner {
+  padding-bottom: 1rem;
+  color: var(--color-gray-800);
+  line-height: 1.6;
+}
